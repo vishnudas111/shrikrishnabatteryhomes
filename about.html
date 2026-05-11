@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Shri Krishna Battery Homes - Authorized Livguard &amp; Exide Dealer in GM Palya</title>
+  <meta name="description" content="Shri Krishna Battery Homes is an authorized Livguard and Exide dealer in GM Palya, Bengaluru. Learn about our team, technical proficiency, and on-site battery and power backup service."/>
+  <meta name="keywords" content="Shri Krishna Battery Homes, Livguard dealer GM Palya, Exide dealer Bengaluru, automotive battery shop Bengaluru, inverter battery Bengaluru, on-site battery service Bengaluru"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#f23f3f',
+            'primary-dark': '#c92d2d',
+            'primary-container': '#ff6b6b',
+            'primary-soft': 'rgba(242,63,63,0.10)',
+            'primary-50': '#ffe9e9',
+            surface: '#fbf9f8',
+            'surface-low': '#f5f3f3',
+            'surface-mid': '#efeded',
+            canvas: '#ffffff',
+            ink: '#1b1c1c',
+            'ink-2': '#4a3f3f',
+            'ink-3': '#8f6f6e',
+            outline: '#e3bebc',
+            'outline-strong': '#8f6f6e',
+            dark: '#1a1a1a',
+            'dark-2': '#303031',
+          },
+          fontFamily: {
+            heading: ['Manrope', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'sm': '0.25rem',
+            DEFAULT: '0.5rem',
+            'md': '0.75rem',
+            'lg': '1rem',
+            'xl': '1.5rem',
+            'full': '9999px',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4 { font-family: 'Manrope', sans-serif; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    #mobile-menu {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+    #mobile-menu.open { max-height: 600px; }
+
+    #products-mobile-sub {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+    }
+
+    .products-dropdown { transition: opacity 0.15s ease, transform 0.15s ease; }
+    .products-dropdown-wrapper:hover .products-dropdown {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .fab-action {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px) scale(0.85);
+      transition: opacity 0.22s cubic-bezier(0.34,1.56,0.64,1),
+                  transform 0.22s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .fab-action.shown { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
+    .fab-action:nth-child(1) { transition-delay: 0.04s; }
+    .fab-action:nth-child(2) { transition-delay: 0.08s; }
+    #fab-main svg { transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), opacity 0.2s; }
+    #fab-main.open #fab-icon-chat { transform: rotate(90deg) scale(0); opacity: 0; }
+    #fab-main.open #fab-icon-x    { transform: rotate(0deg) scale(1); opacity: 1; }
+    #fab-main:not(.open) #fab-icon-chat { transform: rotate(0deg) scale(1); opacity: 1; }
+    #fab-main:not(.open) #fab-icon-x    { transform: rotate(-90deg) scale(0); opacity: 0; }
+
+    .value-card {
+      transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.25s ease;
+    }
+    .value-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(242,63,63,0.09);
+    }
+
+    /* ===== Modern nav links with hover underline animation ===== */
+    .nav-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      padding: 0.55rem 1rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.85);
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 1rem;
+      right: 1rem;
+      bottom: 0.35rem;
+      height: 2px;
+      background: #f23f3f;
+      border-radius: 2px;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.28s cubic-bezier(0.65,0,0.35,1);
+    }
+    .nav-link:hover { color: #ffffff; }
+    .nav-link:hover::after { transform: scaleX(1); }
+    .nav-link--active { color: #ffffff; }
+    .nav-link--active::after { transform: scaleX(1); }
+  </style>
+</head>
+<body class="bg-surface text-ink antialiased overflow-x-hidden">
+
+
+
+
+<!-- ===================== HERO ===================== -->
+<section class="relative overflow-hidden bg-dark">
+  <!-- Background image -->
+  <div class="absolute inset-0 z-0">
+    <img src="brand_assets/hero-about.jpg" alt="About Shri Krishna Battery Homes background" class="w-full h-full object-cover"/>
+  </div>
+  <!-- ============= NAVBAR (overlays hero, transparent) ============= -->
+  <nav class="relative z-50">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-2.5 flex-shrink-0 group">
+          <div class="w-9 h-9 bg-primary rounded-md flex items-center justify-center shadow-[0_2px_6px_rgba(0,0,0,0.18)]">
+            <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24"><path d="M13 2L3 14h7v8l10-12h-7z"/></svg>
+          </div>
+          <span class="font-heading font-extrabold text-lg text-white tracking-tight">Shri Krishna <span class="text-primary">Battery Homes</span></span>
+        </a>
+        <div class="hidden md:flex items-center gap-1">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link nav-link--active">About us</a>
+          <div class="relative products-dropdown-wrapper">
+            <a href="products.html" class="nav-link flex items-center gap-1.5">
+              Our Products
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" stroke-linecap="round"/></svg>
+            </a>
+            <div class="products-dropdown absolute top-full right-0 pt-3 z-50 opacity-0 pointer-events-none transform translate-y-1">
+              <div class="bg-white rounded-xl border border-outline shadow-[0_18px_48px_rgba(0,0,0,0.22)] p-2 w-64">
+                <a href="products.html" class="block px-3 py-2 text-[11px] font-bold text-primary uppercase tracking-[0.14em] mb-1">All Products</a>
+                <a href="products.html#batteries" class="block px-3 py-2.5 text-sm font-medium text-ink-2 hover:bg-primary-50 hover:text-primary rounded-md transition-colors duration-150">Inverter Batteries</a>
+                <a href="products.html#solar" class="block px-3 py-2.5 text-sm font-medium text-ink-2 hover:bg-primary-50 hover:text-primary rounded-md transition-colors duration-150">Solar Solutions</a>
+                <a href="products.html#specialized" class="block px-3 py-2.5 text-sm font-medium text-ink-2 hover:bg-primary-50 hover:text-primary rounded-md transition-colors duration-150">Automotive Batteries</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link">Contact us</a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="contact.html" class="hidden sm:inline-flex items-center gap-1.5 bg-primary text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-primary-dark transition-colors duration-150 active:scale-95 shadow-[0_2px_8px_rgba(0,0,0,0.12)]">
+            Get a Quote
+          </a>
+          <button id="menu-btn" class="md:hidden p-2 rounded text-white/90 hover:bg-white/10 transition-colors duration-150" aria-label="Toggle menu" aria-expanded="false">
+            <svg id="icon-ham" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg>
+            <svg id="icon-x" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden bg-dark/95 backdrop-blur-md border-t border-white/10">
+      <div class="px-5 pt-3 pb-5 flex flex-col gap-1">
+        <a href="index.html" class="px-3 py-2.5 text-sm font-medium text-white/80 hover:bg-white/5 rounded transition-colors duration-150">Home</a>
+        <a href="about.html" class="px-3 py-2.5 text-sm font-medium text-white/80 hover:bg-white/5 rounded transition-colors duration-150">About us</a>
+        <div>
+          <button id="products-mobile-btn" class="w-full px-3 py-2.5 text-sm font-medium text-white/80 hover:bg-white/5 rounded flex items-center justify-between transition-colors duration-150">
+            Our Products
+            <svg id="products-chevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" stroke-linecap="round"/></svg>
+          </button>
+          <div id="products-mobile-sub">
+            <div class="pl-3 pr-1 pt-1 pb-2 flex flex-col gap-0.5">
+              <a href="products.html" class="px-3 py-2 text-sm font-semibold text-primary hover:bg-white/5 rounded transition-colors duration-150">All Products</a>
+              <a href="products.html#batteries" class="px-3 py-2 text-sm text-white/70 hover:bg-white/5 rounded transition-colors duration-150">Inverter Batteries</a>
+              <a href="products.html#solar" class="px-3 py-2 text-sm text-white/70 hover:bg-white/5 rounded transition-colors duration-150">Solar Solutions</a>
+              <a href="products.html#specialized" class="px-3 py-2 text-sm text-white/70 hover:bg-white/5 rounded transition-colors duration-150">Automotive Batteries</a>
+            </div>
+          </div>
+        </div>
+        <a href="contact.html" class="px-3 py-2.5 text-sm font-medium text-white/80 hover:bg-white/5 rounded transition-colors duration-150">Contact us</a>
+        <a href="contact.html" class="mt-2 py-3 text-sm font-bold bg-primary text-white rounded-full text-center hover:bg-primary-dark transition-colors duration-150">Get a Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="absolute inset-0 z-0" style="background: linear-gradient(120deg, rgba(8,4,4,0.55) 0%, rgba(18,8,8,0.40) 55%, rgba(8,4,4,0.20) 100%);"></div>
+  <div class="absolute inset-0 z-0" style="background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.08) 25%, transparent 50%);"></div>
+  <div class="absolute inset-0 z-0" style="background: radial-gradient(ellipse 60% 70% at 20% 50%, rgba(242,63,63,0.14) 0%, transparent 65%);"></div>
+  <div class="absolute inset-0 z-0 opacity-[0.04]" style="background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 60px 60px;"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32 lg:py-36">
+    <div class="max-w-2xl mx-auto text-center">
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-[1.1] tracking-tight mb-5 reveal reveal-delay-1">
+        About Us
+      </h1>
+      <p class="text-lg text-white/70 leading-[1.7] reveal reveal-delay-2">
+        Shri Krishna Battery Homes is a trusted authorized dealer for Livguard and Exide batteries, situated in the GM Palya area of Bengaluru.
+      </p>
+      <p class="text-lg text-white/70 leading-[1.7] reveal reveal-delay-2">
+        From automotive batteries for cars, SUVs and two-wheelers to home inverter backup and solar-compatible setups, we offer a complete range of genuine energy storage solutions, open daily from 10:00 AM to 10:00 PM.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== WELCOME SECTION ===================== -->
+<section class="py-20 md:py-28 px-4 sm:px-6 bg-surface">
+  <div class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-14 items-center">
+    <div class="w-full lg:w-1/2 space-y-5 reveal">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ink leading-[1.2] tracking-tight">
+        Welcome to Shri Krishna Battery Homes<br/>
+        <span class="text-primary">Authorized Livguard &amp; Exide Dealer in GM Palya</span>
+      </h2>
+      <div class="space-y-4 text-ink-2 text-base leading-[1.7]">
+        <p>Shri Krishna Battery Homes is a customer-centric retail and service establishment frequently praised in reviews for excellent service and technical proficiency. We function as an authorized dealer for premium battery brands, primarily Livguard and Exide.</p>
+        <p>Our business covers retail sales, on-site installation, and after-sales maintenance for a wide range of applications, from two-wheelers and cars to heavy-duty home inverters and solar-compatible battery banks.</p>
+        <p>The result is reliable energy storage that combats power inconsistencies and keeps your vehicle ready, backed by genuine warranty stock and honest technical advice.</p>
+      </div>
+    </div>
+    <div class="w-full lg:w-1/2 reveal reveal-delay-2">
+      <div class="relative rounded-lg overflow-hidden" style="aspect-ratio:4/3;">
+        <img src="https://placehold.co/800x600/1a0a0a/ae0c25?text=Shri+Krishna+Battery+Homes" alt="Shri Krishna Battery Homes team and store in GM Palya, Bengaluru" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+        <div class="absolute bottom-5 left-5">
+          <span class="bg-primary text-white text-xs font-bold px-4 py-2 rounded-full">Authorized Dealer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== WHAT WE DO ===================== -->
+<section class="py-20 md:py-28 px-4 sm:px-6 bg-surface-low">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14 reveal">
+      <div class="text-xs font-bold text-primary uppercase tracking-[0.15em] mb-3">What We Do</div>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ink tracking-tight">Retail, Installation &amp; After-Sales</h2>
+      <p class="text-ink-2 text-base leading-[1.7] mt-4 max-w-2xl mx-auto">As an authorized Livguard and Exide dealer, we cover the full lifecycle of automotive, inverter, and solar batteries from purchase advice and on-site fitment to long-term maintenance.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-lg border border-outline p-7 value-card reveal">
+        <div class="w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707M18.364 17.657l-.707-.707M6.343 6.343l-.707-.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-extrabold text-ink mb-3 font-heading">Authorized Retail</h3>
+        <p class="text-ink-2 text-sm leading-[1.7]">Genuine automotive batteries, home inverter batteries, and solar-compatible batteries from Livguard and Exide. Retail and exchange pricing with full manufacturer warranty.</p>
+      </div>
+      <div class="bg-white rounded-lg border border-outline p-7 value-card reveal reveal-delay-1">
+        <div class="w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-extrabold text-ink mb-3 font-heading">Rapid On-Site Service</h3>
+        <p class="text-ink-2 text-sm leading-[1.7]">Quick on-site battery replacement for vehicles and homes, neat wiring, electrolyte topping, and commissioning by technicians known for their technical proficiency and helpful approach.</p>
+      </div>
+      <div class="bg-white rounded-lg border border-outline p-7 value-card reveal reveal-delay-2">
+        <div class="w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-extrabold text-ink mb-3 font-heading">After-Sales Maintenance</h3>
+        <p class="text-ink-2 text-sm leading-[1.7]">Battery health checks, inverter diagnostics, warranty claim handling, and on-call repair. With extended daily hours (10 AM to 10 PM) we are reachable when emergencies strike.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== MISSION & VALUES ===================== -->
+<section class="py-20 md:py-28 px-4 sm:px-6 bg-surface">
+  <div class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-14 lg:items-stretch">
+    <div class="w-full lg:w-1/2 reveal flex">
+      <div class="relative rounded-lg overflow-hidden w-full self-stretch" style="min-height: 540px;">
+        <img src="https://placehold.co/800x800/1a0a0a/ae0c25?text=Battery+%26+Inverter+Service" alt="Battery and inverter service by Shri Krishna Battery Homes, GM Palya, Bengaluru" class="absolute inset-0 w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 right-5 grid grid-cols-2 gap-3">
+          <div class="bg-white/90 backdrop-blur-sm rounded px-4 py-3">
+            <div class="text-2xl font-extrabold text-ink font-heading">Authorized</div>
+            <div class="text-xs text-ink-2 font-medium">Dealer &amp; Service Provider</div>
+          </div>
+          <div class="bg-primary/90 backdrop-blur-sm rounded px-4 py-3">
+            <div class="text-2xl font-extrabold text-white font-heading">Genuine</div>
+            <div class="text-xs text-white/80 font-medium">Warranty-Backed Stock</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="w-full lg:w-1/2 space-y-6 reveal reveal-delay-2 flex flex-col justify-center">
+      <div class="text-xs font-bold text-primary uppercase tracking-[0.15em]">Our Mission</div>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ink leading-[1.2] tracking-tight">
+        Reliable Energy for Every Vehicle &amp; Home in Bengaluru
+      </h2>
+      <p class="text-ink-2 text-base leading-[1.7]">
+        Our mission is to provide reliable energy storage solutions that combat power inconsistencies and ensure vehicle readiness. We deliver high-quality products and rapid support, with the technical proficiency our customers count on.
+      </p>
+      <div class="space-y-4">
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 bg-primary-50 rounded flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-ink text-sm mb-1 font-heading">Quality First</h4>
+            <p class="text-ink-2 text-sm leading-[1.6]">We source only from reputable manufacturers and maintain strict quality standards in every installation.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 bg-primary-50 rounded flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-ink text-sm mb-1 font-heading">Expert Consultation</h4>
+            <p class="text-ink-2 text-sm leading-[1.6]">Our technical team provides honest, data-driven guidance to help clients choose the right system for their specific energy needs.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 bg-primary-50 rounded flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4 class="font-bold text-ink text-sm mb-1 font-heading">Long-Term Relationship</h4>
+            <p class="text-ink-2 text-sm leading-[1.6]">We believe in building lasting relationships through responsive after-sales service, maintenance support, and ongoing technical assistance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="py-20 bg-dark relative overflow-hidden">
+  <div class="absolute inset-0" style="background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(242,63,63,0.15) 0%, transparent 65%);"></div>
+  <div class="relative max-w-3xl mx-auto px-4 sm:px-6 text-center reveal">
+    <div class="text-xs font-bold text-primary uppercase tracking-[0.15em] mb-4">Work With Us</div>
+    <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-5 tracking-tight">Need a New Vehicle or Home Inverter Battery?</h2>
+    <p class="text-white/70 text-base leading-[1.7] mb-8">
+      Our team will check your battery, recommend the right Livguard or Exide unit, and handle on-site fitment and warranty paperwork for you. Open daily from 10 AM to 10 PM.
+    </p>
+    <div class="flex flex-wrap gap-3 justify-center">
+      <a href="contact.html" class="inline-flex items-center gap-2 bg-primary text-white font-bold text-sm px-7 py-3.5 rounded-full hover:bg-primary-container transition-colors duration-150 active:scale-95 shadow-[0_2px_10px_rgba(0,0,0,0.15)]">
+        Contact Us
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="tel:+917353512735" class="inline-flex items-center gap-2 border-2 border-white/30 text-white font-bold text-sm px-7 py-3.5 rounded-full hover:border-white/60 transition-colors duration-150 active:scale-95">
+        Call Now
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-dark-2 py-14">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 mb-10">
+      <div class="sm:col-span-2 md:col-span-1">
+        <div class="flex items-center gap-2.5 mb-4">
+          <div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+            <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <span class="font-heading font-bold text-white text-lg">Shri Krishna Battery Homes</span>
+        </div>
+        <p class="text-slate-400 text-sm leading-relaxed">Authorized Livguard &amp; Exide Dealer in GM Palya.<br/>Automotive, inverter, and solar batteries<br/>with rapid on-site service.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-5">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">Home</a></li>
+          <li><a href="products.html" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">Products</a></li>
+          <li><a href="about.html" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">About Us</a></li>
+          <li><a href="contact.html" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-5">Products</h4>
+        <ul class="space-y-3">
+          <li><a href="products.html#batteries" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">Inverter Batteries</a></li>
+          <li><a href="products.html#solar" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">Solar Solutions</a></li>
+          <li><a href="products.html#specialized" class="text-slate-400 text-sm hover:text-white transition-colors duration-150">Automotive Batteries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-5">Contact</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li class="flex gap-2 items-start">
+            <svg class="w-4 h-4 text-slate-500 flex-shrink-0 mt-0.5 fill-current" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>GM Palya, Bengaluru, Karnataka</span>
+          </li>
+          <li class="flex gap-2 items-start">
+            <svg class="w-4 h-4 text-slate-500 flex-shrink-0 mt-0.5 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+917353512735" class="hover:text-white transition-colors duration-150">+91 73535 12735</a>
+          </li>
+          <li class="flex gap-2 items-start">
+            <svg class="w-4 h-4 text-slate-500 flex-shrink-0 mt-0.5 fill-current" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            <span>Open Daily: 10:00 AM - 10:00 PM</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-700/60 pt-7 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-slate-500 text-xs">2026 Shri Krishna Battery Homes. All rights reserved.</p>
+      <div class="flex gap-5">
+        <a href="#" class="text-slate-500 text-xs hover:text-slate-300 transition-colors duration-150">Privacy Policy</a>
+        <a href="#" class="text-slate-500 text-xs hover:text-slate-300 transition-colors duration-150">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ===================== FAB ===================== -->
+<div class="fixed bottom-6 right-5 z-50 flex flex-col items-end gap-3" id="fab-container">
+  <div class="flex flex-col items-end gap-2.5" id="fab-actions">
+    <div class="fab-action flex items-center gap-3">
+      <span class="bg-dark/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-md whitespace-nowrap">WhatsApp</span>
+      <a href="https://wa.me/917353512735" target="_blank" rel="noopener noreferrer"
+         class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 cursor-pointer"
+         style="transition:transform 0.15s cubic-bezier(0.34,1.56,0.64,1);" aria-label="WhatsApp">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
+    </div>
+    <div class="fab-action flex items-center gap-3">
+      <span class="bg-dark/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-md whitespace-nowrap">Call Us</span>
+      <a href="tel:+917353512735"
+         class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 cursor-pointer"
+         style="transition:transform 0.15s cubic-bezier(0.34,1.56,0.64,1);" aria-label="Call Us">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      </a>
+    </div>
+  </div>
+  <button id="fab-main" onclick="toggleFab()"
+          class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center shadow-[0_2px_10px_rgba(0,0,0,0.15)] hover:shadow-[0_4px_14px_rgba(0,0,0,0.18)] relative cursor-pointer"
+          style="transition:transform 0.2s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.2s ease;"
+          aria-label="Contact options">
+    <svg id="fab-icon-chat" class="w-6 h-6 fill-current absolute" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+    <svg id="fab-icon-x" class="w-5 h-5 fill-current absolute" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+  </button>
+</div>
+
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconHam = document.getElementById('icon-ham');
+  const iconX = document.getElementById('icon-x');
+  let menuOpen = false;
+
+  menuBtn.addEventListener('click', () => {
+    menuOpen = !menuOpen;
+    mobileMenu.classList.toggle('open', menuOpen);
+    iconHam.classList.toggle('hidden', menuOpen);
+    iconX.classList.toggle('hidden', !menuOpen);
+    menuBtn.setAttribute('aria-expanded', menuOpen);
+  });
+
+  document.addEventListener('click', e => {
+    if (menuOpen && !menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+      menuOpen = false;
+      mobileMenu.classList.remove('open');
+      iconHam.classList.remove('hidden');
+      iconX.classList.add('hidden');
+    }
+  });
+
+  const productsMobileBtn = document.getElementById('products-mobile-btn');
+  const productsMobileSub = document.getElementById('products-mobile-sub');
+  const productsChevron = document.getElementById('products-chevron');
+  let productsSubOpen = false;
+  if (productsMobileBtn) {
+    productsMobileBtn.addEventListener('click', () => {
+      productsSubOpen = !productsSubOpen;
+      productsMobileSub.style.maxHeight = productsSubOpen ? productsMobileSub.scrollHeight + 'px' : '0';
+      productsChevron.style.transform = productsSubOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+    });
+  }
+
+  let fabOpen = false;
+  const fabMain = document.getElementById('fab-main');
+  const fabActions = document.querySelectorAll('.fab-action');
+
+  function toggleFab() {
+    fabOpen = !fabOpen;
+    fabMain.classList.toggle('open', fabOpen);
+    if (fabOpen) {
+      fabActions.forEach((el, i) => { el.style.transitionDelay = `${i * 0.05}s`; el.classList.add('shown'); });
+    } else {
+      fabActions.forEach(el => { el.style.transitionDelay = '0s'; el.classList.remove('shown'); });
+    }
+  }
+
+  document.addEventListener('click', e => {
+    if (fabOpen && !document.getElementById('fab-container').contains(e.target)) {
+      fabOpen = false;
+      fabMain.classList.remove('open');
+      fabActions.forEach(el => { el.style.transitionDelay = '0s'; el.classList.remove('shown'); });
+    }
+  });
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
